@@ -1,0 +1,27 @@
+spring:
+  application:
+    name: projectOne
+  security:
+    # Default User Configuration
+    user:
+      name: rolands
+      password: password
+  # DB Configuration
+  datasource:
+    url: jdbc:h2:mem:mydb;DB_CLOSE_DELAY=-1
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
+  h2:
+    console:
+      enabled: true
+  jpa:
+    hibernate:
+      ddl: update
+
+# Logging Settings
+logging:
+  level:
+    org:
+      springframework:
+        security: DEBUG
